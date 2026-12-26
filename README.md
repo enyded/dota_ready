@@ -21,11 +21,9 @@ Then open `http://localhost:8000`.
 
 Screenshots live per-locale under `assets/screenshots/<locale>/`, e.g. `assets/screenshots/en/`,
 `assets/screenshots/ru/`. `en/` is the **default/fallback set** — every screenshot must exist
-there. A locale folder only needs to contain the files that actually differ for that language
-(e.g. a screenshot with visible UI text); anything missing falls back to `en/`. This mirrors the
-planned app/landing localization scope in `docs/PHASE10_PRODUCTION_PLAN.md` ("Localization")
-without requiring a language switcher to exist yet — right now the page only renders `en/`, but
-capturing screenshots per-locale from day one avoids a re-shoot later.
+there. The site serves ten languages with a language switcher. The localized pages currently
+reuse English screenshots. When adding translated captures, check the generated image paths
+and keep English assets available for every missing translation.
 
 Filenames must stay identical across locale folders so the fallback lookup is a pure path swap:
 - `app-main.png`, `app-match-found.png`, `app-notification.png`, `app-party-notification.png`,
