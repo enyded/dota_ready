@@ -48,7 +48,8 @@ file immediately.
   the source documents live under `docs/legal/` in the main repository.
 - [x] **Legal pages published** — `privacy.html`, `terms.html`, and `disclaimer.html` publish the
   English documents maintained under `docs/legal/`, including Firebase/Crashlytics, Telegram,
-  Google Play subscriptions, retention, security, and verified support deletion. The policy has
+  Google Play subscriptions, Android AdMob ads and reward verification, retention, security,
+  and verified support deletion. The policy has
   no `noindex` directive and `robots.txt` allows every public page and presentation asset.
 - [x] **Hosting** — deploying via GitHub Pages on this repo for now (Settings → Pages → Source:
   Deploy from a branch → `main` → `/` (root) → Save), served at

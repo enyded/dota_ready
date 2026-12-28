@@ -18,7 +18,7 @@
     </nav>
     <h1>ReAccept Privacy Policy</h1>
 
-    <p><strong>Effective date:</strong> September 7, 2026<br>
+    <p><strong>Effective date:</strong> December 28, 2026<br>
        <strong>Publisher:</strong> REACCEPT<br>
        <strong>Privacy contact:</strong> <a href="mailto:support@re-accept.com">support@re-accept.com</a></p>
 
@@ -87,6 +87,31 @@
       identifiers, PC names, Firebase Authentication identifiers, purchase tokens, or
       message/preview contents to Analytics.</p>
 
+    <h3>Android advertising and rewarded Accepts</h3>
+    <p>When advertising is enabled, eligible Android users may see a banner on the home screen or
+      choose to watch a rewarded ad for extra Accepts. ReAccept requests only non-personalized
+      ads from Google AdMob. Non-personalized ads are not selected based on past activity, but
+      Google may still use approximate location for contextual ads and identifiers to limit how
+      often ads are shown, measure ad performance, and prevent fraud.</p>
+    <p>The Google Mobile Ads SDK may collect and share IP addresses (which can indicate approximate
+      location), app and ad interactions such as taps and video views, performance and crash
+      diagnostics, and identifiers such as the Android advertising ID, app set ID, and, where
+      applicable, identifiers associated with accounts signed in on the device. Google uses this
+      data to serve and measure ads and prevent fraud. See
+      <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">Google's Mobile Ads SDK data disclosure</a>.</p>
+    <p>ReAccept uses Google's User Messaging Platform (UMP) to check whether an ad privacy message
+      is needed and to apply the choices made there. ReAccept requests ads only when UMP permits
+      it. Depending on the user's location and choices, ads may be limited or unavailable. These
+      choices are separate from the app's enhanced analytics setting and the website's measurement
+      setting.</p>
+    <p>For a rewarded ad, ReAccept sends AdMob a random, one-time token to match Google's signed
+      server-to-server confirmation to the reward attempt. No ReAccept account or device
+      identifier, pairing information, or gameplay data is included in that token, and the app
+      does not send AdMob a ReAccept user ID for reward verification. The backend temporarily
+      links a hash of the token to the Android app identity and device. It uses Google's callback,
+      including the ad unit, reward amount, timestamp, and transaction identifier, to verify and
+      credit the reward once. Rewarded Accepts are stored as part of the user's entitlement balance.</p>
+
     <h3>Google Play subscriptions</h3>
     <p>When Google Play subscriptions are enabled and a user starts or restores a subscription,
       Google processes the payment method and billing transaction under Google's own terms and
@@ -140,6 +165,7 @@
       <li>authenticate installations and pair a phone with a PC;</li>
       <li>relay connection state, ready checks, party invites, and requested actions;</li>
       <li>enforce free and paid feature entitlements and restore verified purchases;</li>
+      <li>serve non-personalized Android ads, measure their performance, and verify earned rewards;</li>
       <li>prevent replay, duplicate purchase claims, fraud, and abuse;</li>
       <li>diagnose crashes, reliability problems, and support requests;</li>
       <li>measure acquisition sources, activation, feature use, and subscription conversion so
@@ -147,7 +173,7 @@
         enhanced-analytics consent, this is limited to cookieless measurement and modeling;</li>
       <li>maintain service security and comply with legal obligations.</li>
     </ul>
-    <p>ReAccept does not sell personal data or display third-party ads. ReAccept links its Google
+    <p>ReAccept does not sell personal data. ReAccept links its Google
       Analytics property to Google Ads. Consented identifier-based data and limited cookieless
       signals are used, as permitted by the applicable consent state, to attribute or model app
       installs, measure campaign performance and subscription conversions, and optimize ReAccept
@@ -155,8 +181,8 @@
       or cross-service tracking.</p>
 
     <h2>Service providers and sharing</h2>
-    <p>Data is shared only when needed to operate a requested feature, maintain the service, or
-      comply with law. Current service providers and recipients for the described features are:</p>
+    <p>Data is shared only when needed for the purposes described above or to comply with law.
+      Current service providers and recipients for the described features are:</p>
     <ul>
       <li><strong>QDE:</strong> production VPS hosting;</li>
       <li><strong>Cloudflare:</strong> DNS, TLS termination, reverse proxy, and DDoS protection;</li>
@@ -166,6 +192,8 @@
       <li><strong>Google Ads:</strong> install attribution or modeling, campaign and conversion
         measurement, and non-personalized acquisition-campaign optimization using consented
         identifier-based data and limited cookieless signals;</li>
+      <li><strong>Google AdMob:</strong> Android ad delivery and measurement, ad privacy choices
+        through UMP, fraud prevention, and rewarded-ad verification;</li>
       <li><strong>Google Play:</strong> app distribution, subscription checkout, purchase verification,
         and subscription lifecycle notifications when Play Billing is enabled;</li>
       <li><strong>Telegram:</strong> the optional bot, notifications, party-invite previews, and
@@ -199,6 +227,12 @@
       <li>unclaimed advertising-attribution sessions expire after 7 days, one-time browser
         handoffs expire after 10 minutes, and claimed attribution and conversion-delivery records
         are deleted after 90 days once no delivery retry remains pending;</li>
+      <li>rewarded-ad attempts expire after 10 minutes. Matched or cancelled attempts are removed
+        immediately; expired attempts are removed by scheduled cleanup after allowing 24 hours
+        for delayed verification. To prevent duplicate credit, ReAccept keeps the one-way hash of
+        the AdMob transaction identifier and the time received, without an account or device link,
+        and removes the receipt in scheduled cleanup after two days. Google retains AdMob data
+        according to its own practices;</li>
       <li>after a verified deletion request, ReAccept retains the existing one-way hashed Android
         or Telegram fingerprint and highest free-use count without the former Firebase UID,
         Telegram user ID, device ID, system ID, PC name, pairing, purchase token, or event history.
@@ -230,6 +264,10 @@
       any marketing page.
       Unpairing or unlinking revokes that connection but does not by itself erase historical
       backend or provider records.</p>
+    <p>When Google requires an ad privacy options entry, Android users can review, change, or
+      withdraw their ad choices in <strong>Settings → Ad privacy options</strong>. Users can also
+      reset or delete their advertising ID through Android's ad settings. Changing an ad privacy
+      choice does not change the separate enhanced analytics setting or erase data already processed.</p>
     <p>To request access, correction, or deletion of ReAccept data, email
       <a href="mailto:support@re-accept.com?subject=Privacy%20request">support@re-accept.com</a>
       with the subject <strong>Privacy request</strong> and include the Support ID shown in the app
