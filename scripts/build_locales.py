@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import hashlib
 import json
+import re
 from html import escape
 from pathlib import Path
 from string import Template
@@ -71,6 +73,25 @@ def language_switcher(current: str, page: str) -> str:
         f'<div class="language-menu">{"".join(links)}</div>'
         "</details>"
     )
+
+
+# Keep the published URLs stable until each screenshot is actually replaced.
+PUBLISHED_SCREENSHOTS = {
+    "app-main.png": "35a29ed50314",
+    "app-match-found.png": "82080834e267",
+    "app-settings.png": "665f0c09cc6d",
+}
+
+
+def refresh_screenshot_urls(html: str) -> str:
+    for name, published in PUBLISHED_SCREENSHOTS.items():
+        asset = f"assets/screenshots/en/{name}"
+        if asset not in html:
+            continue
+        digest = hashlib.sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
+        revision = "20260820-1" if digest == published else digest
+        html = re.sub(re.escape(asset) + r"\?rev=[\w-]+", f"{asset}?rev={revision}", html)
+    return html
 
 
 def render_steps(items: list[dict[str, str]], image_prefix: str, images: list[str]) -> str:
@@ -162,7 +183,7 @@ def render_home(language: str, catalog: dict[str, Any], template: Template) -> s
         "faq": render_faq(page["faq"]),
         "json_ld": json_ld,
     }
-    output = template.safe_substitute(values)
+    output = refresh_screenshot_urls(template.safe_substitute(values))
     destination = ROOT / locale_dir / "index.html"
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(output, encoding="utf-8", newline="\n")
@@ -257,6 +278,12 @@ def main() -> None:
     missing = set(LOCALE_DIRS) - set(catalogs)
     if missing:
         raise SystemExit(f"Missing locale catalogs: {', '.join(sorted(missing))}")
+    # English is hand-authored. Preserve its line endings and all unrelated markup.
+    index = ROOT / "index.html"
+    original = index.read_bytes()
+    updated = refresh_screenshot_urls(original.decode("utf-8")).encode("utf-8")
+    if updated != original:
+        index.write_bytes(updated)
     for language in LOCALE_DIRS:
         render_home(language, catalogs[language], home_template)
         render_guide(language, catalogs[language], guide_template)
