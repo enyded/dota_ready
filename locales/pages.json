@@ -12,9 +12,27 @@
     "home": {
       "title": "ReAccept — Dota-2-Matches vom Handy annehmen",
       "description": "Erhalte eine Benachrichtigung und nimm gefundene Dota-2-Matches, Partyeinladungen und den Spielstart sicher über deinen eigenen PC an.",
-      "offer_description": "Kostenlos: insgesamt 3 Remote-Annahmen. Abonnement: unbegrenzte Remote-Annahmen.",
+      "offer_description": "Match-Benachrichtigungen sind kostenlos. Du startest mit 8 Remote-Annahmen, kannst auf Android weitere verdienen oder mit Premium unbegrenzt Matches annehmen.",
       "tagline": "Remote-Begleiter für Dota 2", "subhead": "Lass dich benachrichtigen, nimm gefundene Matches und Partyeinladungen an oder starte Dota 2 aus der Ferne — sicher über deinen gekoppelten PC.",
-      "trial_note": "Kostenlos testen — 3 Remote-Annahmen ohne zusätzliches Konto.", "telegram_note": "Du kannst statt der Android-App auch Telegram mit der Desktop-App verbinden.",
+      "trial_note": "Starte mit 8 kostenlosen Remote-Annahmen.", "telegram_note": "Du kannst statt der Android-App auch Telegram mit der Desktop-App verbinden.",
+      "invite_link": "Hast du einen Einladungscode?",
+      "invite_title": "Freunde einladen und jeweils bis zu 7 Tage Premium erhalten",
+      "invite_send": "Code senden",
+      "invite_send_text": "Kopple dein Handy oder verknüpfe Telegram. Wähle in ReAccept für Windows „Freund einladen“ → „Einladungscode holen“. Teile den Code privat. Er gilt einmal und läuft nach 72 Stunden ab.",
+      "invite_use": "Code einlösen",
+      "invite_use_text": "Gib einen gültigen Code bei der Einrichtung oder innerhalb von 12 Stunden nach der Registrierung dieses PCs in der Windows-App ein. Nimm dann ein Dota-2-Match über die gekoppelte Android-App oder Telegram an.",
+      "invite_activation": "Die erste erfolgreiche Remote-Annahme nach der Codeeingabe aktiviert die Einladung. Koppeln allein reicht nicht.",
+      "invite_rules": "Regeln und Grenzen",
+      "invite_limits": "Eine Einladung pro neuem PC. Keine Selbsteinladungen oder erneute Einlösung mit demselben Konto. Wer einlädt, erhält für bis zu zwei Aktivierungen innerhalb von jeweils 30 Tagen einen Bonus.",
+      "invite_time": "Du kannst bis zu 90 ungenutzte Tage sammeln. Bei 88 sind noch 2 möglich. Die Zeit läuft auch offline weiter und pausiert bei bezahltem Zugang.",
+      "rewards_title": "Mehr Remote-Annahmen auf Android",
+      "rewards_text": "Bei 6 oder weniger verbleibenden Annahmen kannst du eventuell ein Werbevideo ansehen. Nach vollständiger Wiedergabe und Prüfung erhältst du bis zu 2 weitere Annahmen, höchstens bis zu einem Guthaben von 8.",
+      "free_label": "Kostenlos",
+      "free_text": "Match-Benachrichtigungen bleiben kostenlos. Du startest mit 8 Remote-Annahmen. Auf Android sind Banner möglich.",
+      "bonus_label": "Premium per Einladung",
+      "bonus_text": "Unbegrenzte Remote-Annahmen an deinen Bonustagen. Android kann weiterhin Banner anzeigen.",
+      "paid_label": "Bezahltes Premium",
+      "paid_text": "Unbegrenzte Remote-Annahmen und keine Android-Banner während der bezahlten Laufzeit.",
       "hero_alt": "ReAccept auf Android mit einem gefundenen Dota-2-Match und Annahme-Schaltfläche",
       "how_title": "So funktioniert es", "steps_note": "Abbrechen in der App schließt nur die Meldung auf dem Handy und lehnt das eigentliche Match nicht ab.", "guide_link": "Ausführliche Anleitung: Dota-2-Match vom Handy annehmen",
       "steps": [
@@ -42,7 +60,7 @@
         {"question": "Kann ReAccept zu einer Sperre führen?", "answer": "ReAccept liest keinen Spielspeicher und automatisiert kein Gameplay. Es erkennt den Ready Check lokal und führt nur die von dir angeforderte Eingabe aus. Eine Garantie zu Anti-Cheat-Richtlinien können wir nicht geben."},
         {"question": "Funktioniert es bei einem nicht englischen Dota-2-Client?", "answer": "Ja. Die Ready-Check-Erkennung ist sprachunabhängig und liest keinen Text."},
         {"question": "Funktioniert es bei gesperrtem Handy?", "answer": "Ja, wenn Hintergrundaktivität und Benachrichtigungen für ReAccept erlaubt sind."},
-        {"question": "Was ist kostenlos?", "answer": "Match-Benachrichtigungen bleiben kostenlos. Drei Remote-Annahmen sind enthalten; danach ist für weitere Remote-Annahmen ein Abonnement erforderlich."}
+        {"question": "Was ist kostenlos?", "answer": "Match-Benachrichtigungen sind kostenlos. Du startest mit 8 Remote-Annahmen, kannst auf Android weitere verdienen oder mit Premium unbegrenzt Matches annehmen."}
       ],
       "windows_description": "Installer mit automatischen Updates für Windows 10/11 (64 Bit).", "android_description": "Installiere ReAccept sicher über Google Play und erhalte automatische Updates."
     },
@@ -57,7 +75,7 @@
         {"title": "Match am Handy annehmen", "text": "Tippe in der Android-Benachrichtigung, App oder im Telegram-Chat auf Annehmen.", "alt": ""}
       ],
       "requirements_title": "Was muss weiterlaufen?", "requirements_one": "Dein Windows-PC muss eingeschaltet, online und mit laufendem ReAccept-Agenten bleiben. Dota 2 muss während der Suche geöffnet sein.", "requirements_two": "Der Agent erkennt den Ready Check lokal. Er liest keinen Spielspeicher und injiziert keinen Code in Dota 2.",
-      "choices_title": "Android oder Telegram", "choices_one": "Android bietet Push-Benachrichtigungen, In-App-Dialoge, Käufe und Remote-Aktionen.", "choices_two": "Alternativ kannst du Telegram in der Desktop-App verbinden. Benachrichtigungen sind kostenlos; nach drei Remote-Annahmen ist für unbegrenzte Annahmen ein Abonnement nötig.",
+      "choices_title": "Android oder Telegram", "choices_one": "Android bietet Push-Benachrichtigungen, In-App-Dialoge, Käufe und Remote-Aktionen.", "choices_two": "Alternativ kannst du Telegram in der Desktop-App verbinden. Match-Benachrichtigungen sind kostenlos. Du startest mit 8 Remote-Annahmen, kannst auf Android weitere verdienen oder mit Premium unbegrenzt Matches annehmen.",
       "setup_title": "ReAccept einrichten", "setup_intro": "Installiere den Windows-Agenten, kopple Android oder Telegram und führe vor der nächsten Suche einen Test durch.", "go_downloads": "Zu den Downloads", "full_setup": "Vollständige Einrichtung ansehen"
     }
   },
@@ -71,8 +89,26 @@
       "consent_decline": "Rechazar", "consent_accept": "Permitir medición", "consent_settings": "Ajustes de medición"
     },
     "home": {
-      "title": "ReAccept — Acepta partidas de Dota 2 desde el móvil", "description": "Recibe avisos y acepta partidas de Dota 2, invitaciones de grupo o inicia el juego de forma remota y segura en tu propio PC.", "offer_description": "Gratis: 3 aceptaciones remotas en total. Suscripción: aceptaciones remotas ilimitadas.",
-      "tagline": "Compañero remoto para Dota 2", "subhead": "Recibe avisos, acepta partidas e invitaciones de grupo e inicia Dota 2 de forma remota mediante tu PC vinculado.", "trial_note": "Pruébalo gratis: 3 aceptaciones remotas sin crear otra cuenta.", "telegram_note": "También puedes vincular Telegram desde la aplicación de escritorio.", "hero_alt": "ReAccept muestra una partida de Dota 2 encontrada y el botón Aceptar",
+      "title": "ReAccept — Acepta partidas de Dota 2 desde el móvil", "description": "Recibe avisos y acepta partidas de Dota 2, invitaciones de grupo o inicia el juego de forma remota y segura en tu propio PC.", "offer_description": "Los avisos son gratis. Empiezas con 8 aceptaciones remotas, puedes ganar más en Android o aceptar sin límites con Premium.",
+      "tagline": "Compañero remoto para Dota 2", "subhead": "Recibe avisos, acepta partidas e invitaciones de grupo e inicia Dota 2 de forma remota mediante tu PC vinculado.", "trial_note": "Empieza con 8 aceptaciones remotas gratis.", "telegram_note": "También puedes vincular Telegram desde la aplicación de escritorio.", "hero_alt": "ReAccept muestra una partida de Dota 2 encontrada y el botón Aceptar",
+      "invite_link": "¿Tienes un código de invitación?",
+      "invite_title": "Invita a un amigo y conseguid hasta 7 días de Premium cada uno",
+      "invite_send": "Enviar un código",
+      "invite_send_text": "Vincula tu móvil o Telegram. En ReAccept para Windows, selecciona «Invitar a un amigo» → «Obtener código». Compártelo en privado. Es de un solo uso y caduca en 72 horas.",
+      "invite_use": "Usar un código",
+      "invite_use_text": "Introduce un código válido en la app de Windows durante la configuración o en las 12 horas siguientes al registro del PC. Acepta una partida de Dota 2 con la app de Android o Telegram vinculados.",
+      "invite_activation": "La primera partida que aceptes correctamente a distancia tras introducir el código activa la invitación. No basta con vincular el móvil.",
+      "invite_rules": "Reglas y límites",
+      "invite_limits": "Una invitación por PC nuevo. No puedes invitarte ni canjear otra invitación con la misma cuenta. Quien invita puede recibir premios por dos activaciones en cualquier periodo de 30 días.",
+      "invite_time": "Puedes acumular hasta 90 días sin usar. Si tienes 88, puedes sumar 2. El tiempo corre sin conexión y se pausa mientras tengas acceso de pago.",
+      "rewards_title": "Más aceptaciones remotas en Android",
+      "rewards_text": "Si te quedan 6 o menos, puede aparecer la opción de ver un anuncio. Míralo entero y, tras la verificación, recibirás hasta 2 más, hasta alcanzar un saldo de 8.",
+      "free_label": "Gratis",
+      "free_text": "Los avisos de partida siguen siendo gratis. Empiezas con 8 aceptaciones remotas. Puede haber banners en Android.",
+      "bonus_label": "Premium por invitación",
+      "bonus_text": "Aceptaciones remotas ilimitadas durante los días de regalo. Android puede seguir mostrando banners.",
+      "paid_label": "Premium de pago",
+      "paid_text": "Aceptaciones remotas ilimitadas y sin banners en Android mientras dure el plan de pago.",
       "how_title": "Cómo funciona", "steps_note": "Cancelar en la app solo cierra el aviso del móvil; no rechaza la partida de Dota 2.", "guide_link": "Guía completa para aceptar una partida de Dota 2 desde el móvil",
       "steps": [
         {"title": "Instala el agente de escritorio", "text": "Permanece activo en tu PC Windows mientras buscas partida.", "alt": "Aplicación de escritorio ReAccept conectada y con Dota 2 detectado"},
@@ -99,7 +135,7 @@
         {"question": "¿Puede causar un bloqueo?", "answer": "ReAccept no lee la memoria ni automatiza la partida. Detecta localmente la confirmación y realiza únicamente la acción solicitada. No podemos garantizar políticas antitrampas."},
         {"question": "¿Funciona si Dota 2 no está en inglés?", "answer": "Sí. La detección no depende del idioma ni de leer texto."},
         {"question": "¿Funciona con el móvil bloqueado?", "answer": "Sí, si permites las notificaciones y la actividad en segundo plano de ReAccept."},
-        {"question": "¿Qué incluye gratis?", "answer": "Las notificaciones son siempre gratuitas. Incluye tres aceptaciones remotas; después se necesita una suscripción para seguir aceptando a distancia."}
+        {"question": "¿Qué incluye gratis?", "answer": "Los avisos son gratis. Empiezas con 8 aceptaciones remotas, puedes ganar más en Android o aceptar sin límites con Premium."}
       ],
       "windows_description": "Instalador con actualizaciones automáticas para Windows 10/11 de 64 bits.", "android_description": "Instala ReAccept de forma segura desde Google Play y recibe actualizaciones automáticas."
     },
@@ -114,7 +150,7 @@
         {"title": "Acepta desde el móvil", "text": "Pulsa Aceptar en la notificación, la app Android o el chat de Telegram.", "alt": ""}
       ],
       "requirements_title": "¿Qué debe seguir funcionando?", "requirements_one": "El PC Windows debe permanecer encendido, conectado a internet y con el agente ReAccept activo. Dota 2 debe seguir abierto.", "requirements_two": "El agente detecta la confirmación localmente. No lee memoria ni inyecta código en Dota 2.",
-      "choices_title": "Android o Telegram", "choices_one": "Android ofrece notificaciones push, diálogo en la app, compras y acciones remotas.", "choices_two": "También puedes vincular Telegram desde el escritorio. Los avisos son gratuitos; tras tres aceptaciones remotas necesitas una suscripción para uso ilimitado.",
+      "choices_title": "Android o Telegram", "choices_one": "Android ofrece notificaciones push, diálogo en la app, compras y acciones remotas.", "choices_two": "También puedes vincular Telegram desde el escritorio. Los avisos son gratis. Empiezas con 8 aceptaciones remotas, puedes ganar más en Android o aceptar sin límites con Premium.",
       "setup_title": "Configura ReAccept", "setup_intro": "Instala el agente de Windows, vincula Android o Telegram y haz una prueba antes de tu próxima búsqueda.", "go_downloads": "Ir a descargas", "full_setup": "Ver la configuración completa"
     }
   },
@@ -128,8 +164,26 @@
       "consent_decline": "Tolak", "consent_accept": "Izinkan pengukuran", "consent_settings": "Pengaturan pengukuran"
     },
     "home": {
-      "title": "ReAccept — Terima match Dota 2 dari HP", "description": "Dapatkan notifikasi dan terima match Dota 2, undangan party, atau jalankan game dari jarak jauh melalui PC milikmu sendiri.", "offer_description": "Gratis: total 3 remote accept. Langganan: remote accept tanpa batas.",
-      "tagline": "Pendamping jarak jauh untuk Dota 2", "subhead": "Dapatkan notifikasi, terima match dan undangan party, serta jalankan Dota 2 dari jarak jauh melalui PC yang sudah dipasangkan.", "trial_note": "Coba gratis — 3 remote accept tanpa membuat akun tambahan.", "telegram_note": "Kamu juga dapat menautkan Telegram dari aplikasi desktop.", "hero_alt": "ReAccept menampilkan match Dota 2 yang ditemukan dengan tombol Accept",
+      "title": "ReAccept — Terima match Dota 2 dari HP", "description": "Dapatkan notifikasi dan terima match Dota 2, undangan party, atau jalankan game dari jarak jauh melalui PC milikmu sendiri.", "offer_description": "Notifikasi match gratis. Mulai dengan 8 remote accept, dapatkan tambahan di Android atau nikmati remote accept tanpa batas dengan Premium.",
+      "tagline": "Pendamping jarak jauh untuk Dota 2", "subhead": "Dapatkan notifikasi, terima match dan undangan party, serta jalankan Dota 2 dari jarak jauh melalui PC yang sudah dipasangkan.", "trial_note": "Mulai dengan 8 remote accept gratis.", "telegram_note": "Kamu juga dapat menautkan Telegram dari aplikasi desktop.", "hero_alt": "ReAccept menampilkan match Dota 2 yang ditemukan dengan tombol Accept",
+      "invite_link": "Punya kode undangan?",
+      "invite_title": "Undang teman dan dapatkan hingga 7 hari Premium per orang",
+      "invite_send": "Kirim kode",
+      "invite_send_text": "Pasangkan HP atau tautkan Telegram. Di ReAccept untuk Windows, pilih “Undang teman” → “Dapatkan kode undangan”. Bagikan secara pribadi. Kode hanya bisa dipakai sekali dan berlaku 72 jam.",
+      "invite_use": "Gunakan kode",
+      "invite_use_text": "Masukkan kode yang valid di aplikasi Windows saat penyiapan atau dalam 12 jam setelah PC didaftarkan. Terima match Dota 2 lewat aplikasi Android atau Telegram yang terhubung.",
+      "invite_activation": "Remote accept pertama yang berhasil setelah kode dimasukkan akan mengaktifkan undangan. Menautkan perangkat saja tidak cukup.",
+      "invite_rules": "Aturan dan batas bonus",
+      "invite_limits": "Satu undangan per PC baru. Kamu tidak bisa mengundang diri sendiri atau memakai undangan lain dengan akun yang sama. Pengundang bisa mendapat bonus untuk dua aktivasi dalam rentang 30 hari.",
+      "invite_time": "Kamu bisa menyimpan hingga 90 hari yang belum terpakai. Jika tersisa 88, kamu bisa menambah 2. Waktu tetap berjalan saat offline dan berhenti sementara selama akses berbayar aktif.",
+      "rewards_title": "Lebih banyak remote accept di Android",
+      "rewards_text": "Jika tersisa 6 atau kurang, kamu mungkin mendapat tawaran menonton iklan. Tonton sampai selesai untuk mendapat hingga 2 tambahan setelah verifikasi. Iklan bisa mengisi saldo hingga 8.",
+      "free_label": "Gratis",
+      "free_text": "Notifikasi match tetap gratis. Kamu mulai dengan 8 remote accept. Banner bisa muncul di Android.",
+      "bonus_label": "Premium dari undangan",
+      "bonus_text": "Remote accept tanpa batas selama masa bonus. Banner Android masih bisa muncul.",
+      "paid_label": "Premium berbayar",
+      "paid_text": "Remote accept tanpa batas dan tanpa banner Android selama paket berbayar aktif.",
       "how_title": "Cara kerja", "steps_note": "Cancel di aplikasi hanya menutup notifikasi di HP dan tidak menolak match Dota 2.", "guide_link": "Baca panduan menerima match Dota 2 dari HP",
       "steps": [
         {"title": "Instal agen desktop", "text": "Agen tetap berjalan di PC Windows saat kamu mencari match.", "alt": "Aplikasi desktop ReAccept terhubung dan mendeteksi Dota 2"},
@@ -156,7 +210,7 @@
         {"question": "Apakah ini bisa membuat akun diblokir?", "answer": "ReAccept tidak membaca memori game atau mengotomatiskan gameplay. Aplikasi mendeteksi ready check secara lokal dan hanya menjalankan input yang kamu minta. Kami tidak dapat menjamin kebijakan anti-cheat."},
         {"question": "Apakah bekerja jika Dota 2 bukan bahasa Inggris?", "answer": "Ya. Deteksi ready check tidak bergantung bahasa dan tidak membaca teks."},
         {"question": "Apakah bekerja saat HP terkunci?", "answer": "Ya, jika notifikasi dan aktivitas latar belakang ReAccept diizinkan."},
-        {"question": "Apa yang gratis?", "answer": "Notifikasi match selalu gratis. Tiga remote accept tersedia gratis; setelah itu diperlukan langganan untuk accept jarak jauh berikutnya."}
+        {"question": "Apa yang gratis?", "answer": "Notifikasi match gratis. Mulai dengan 8 remote accept, dapatkan tambahan di Android atau nikmati remote accept tanpa batas dengan Premium."}
       ],
       "windows_description": "Installer dengan pembaruan otomatis untuk Windows 10/11 64-bit.", "android_description": "Instal ReAccept dengan aman dari Google Play dan dapatkan pembaruan otomatis."
     },
@@ -171,7 +225,7 @@
         {"title": "Terima match dari HP", "text": "Ketuk Accept di notifikasi Android, aplikasi, atau chat Telegram.", "alt": ""}
       ],
       "requirements_title": "Apa yang harus tetap berjalan?", "requirements_one": "PC Windows harus menyala, terhubung ke internet, dan menjalankan agen ReAccept. Dota 2 harus tetap terbuka saat matchmaking.", "requirements_two": "Agen mendeteksi ready check secara lokal. Agen tidak membaca memori game atau menyuntikkan kode ke Dota 2.",
-      "choices_title": "Android atau Telegram", "choices_one": "Android menyediakan push notification, dialog dalam aplikasi, pembelian, dan aksi jarak jauh.", "choices_two": "Atau tautkan Telegram dari desktop. Notifikasi gratis; setelah tiga remote accept, langganan diperlukan untuk accept tanpa batas.",
+      "choices_title": "Android atau Telegram", "choices_one": "Android menyediakan push notification, dialog dalam aplikasi, pembelian, dan aksi jarak jauh.", "choices_two": "Atau tautkan Telegram dari desktop. Notifikasi match gratis. Mulai dengan 8 remote accept, dapatkan tambahan di Android atau nikmati remote accept tanpa batas dengan Premium.",
       "setup_title": "Siapkan ReAccept", "setup_intro": "Instal agen Windows, pasangkan Android atau Telegram, lalu lakukan satu tes sebelum matchmaking berikutnya.", "go_downloads": "Buka unduhan", "full_setup": "Lihat panduan lengkap"
     }
   },
@@ -185,8 +239,26 @@
       "consent_decline": "Odrzuć", "consent_accept": "Zezwól na pomiar", "consent_settings": "Ustawienia pomiaru"
     },
     "home": {
-      "title": "ReAccept — Akceptuj mecze Dota 2 z telefonu", "description": "Otrzymuj powiadomienia i akceptuj znalezione mecze Dota 2, zaproszenia do drużyny oraz uruchamiaj grę zdalnie na własnym komputerze.", "offer_description": "Bezpłatnie: łącznie 3 zdalne akceptacje. Subskrypcja: nielimitowane zdalne akceptacje.",
-      "tagline": "Zdalny pomocnik do Dota 2", "subhead": "Otrzymuj powiadomienia, akceptuj mecze i zaproszenia oraz uruchamiaj Dota 2 zdalnie przez sparowany komputer.", "trial_note": "Wypróbuj bezpłatnie — 3 zdalne akceptacje bez dodatkowego konta.", "telegram_note": "Zamiast aplikacji Android możesz połączyć Telegram z aplikacją desktopową.", "hero_alt": "ReAccept pokazuje znaleziony mecz Dota 2 i przycisk Akceptuj",
+      "title": "ReAccept — Akceptuj mecze Dota 2 z telefonu", "description": "Otrzymuj powiadomienia i akceptuj znalezione mecze Dota 2, zaproszenia do drużyny oraz uruchamiaj grę zdalnie na własnym komputerze.", "offer_description": "Powiadomienia są bezpłatne. Na start masz 8 zdalnych akceptacji. Na Androidzie możesz zdobyć więcej, a z Premium akceptować bez limitu.",
+      "tagline": "Zdalny pomocnik do Dota 2", "subhead": "Otrzymuj powiadomienia, akceptuj mecze i zaproszenia oraz uruchamiaj Dota 2 zdalnie przez sparowany komputer.", "trial_note": "Na start 8 bezpłatnych zdalnych akceptacji.", "telegram_note": "Zamiast aplikacji Android możesz połączyć Telegram z aplikacją desktopową.", "hero_alt": "ReAccept pokazuje znaleziony mecz Dota 2 i przycisk Akceptuj",
+      "invite_link": "Masz kod zaproszenia?",
+      "invite_title": "Zaproś znajomego i zyskajcie nawet po 7 dni Premium",
+      "invite_send": "Wyślij kod",
+      "invite_send_text": "Sparuj telefon lub połącz Telegram. W ReAccept dla Windows wybierz „Zaproś znajomego” → „Pobierz kod zaproszenia”. Wyślij go prywatnie. Kod jest jednorazowy i wygasa po 72 godzinach.",
+      "invite_use": "Użyj kodu",
+      "invite_use_text": "Wpisz ważny kod w aplikacji Windows podczas konfiguracji lub w ciągu 12 godzin od rejestracji tego komputera. Zaakceptuj mecz Dota 2 przez połączoną aplikację na Androida lub Telegram.",
+      "invite_activation": "Pierwsza udana zdalna akceptacja po wpisaniu kodu aktywuje zaproszenie. Samo parowanie nie wystarczy.",
+      "invite_rules": "Zasady i limity",
+      "invite_limits": "Jedno zaproszenie na nowy komputer. Nie możesz zaprosić siebie ani ponownie skorzystać z zaproszenia na tym samym koncie. Zapraszający może otrzymać bonus za dwie aktywacje w dowolnym okresie 30 dni.",
+      "invite_time": "Możesz mieć do 90 niewykorzystanych dni. Jeśli masz 88, możesz zyskać jeszcze 2. Czas płynie również offline, ale zatrzymuje się na okres płatnego dostępu.",
+      "rewards_title": "Więcej zdalnych akceptacji na Androidzie",
+      "rewards_text": "Gdy zostanie Ci 6 akceptacji lub mniej, może pojawić się opcja obejrzenia reklamy. Obejrzyj ją do końca, by po weryfikacji zyskać do 2 akceptacji. Reklamami uzupełnisz saldo do 8.",
+      "free_label": "Za darmo",
+      "free_text": "Powiadomienia o meczach pozostają bezpłatne. Na start masz 8 zdalnych akceptacji. Android może wyświetlać banery.",
+      "bonus_label": "Premium z zaproszenia",
+      "bonus_text": "Zdalne akceptacje bez limitu w czasie bonusu. Banery na Androidzie nadal mogą się pojawiać.",
+      "paid_label": "Płatne Premium",
+      "paid_text": "Zdalne akceptacje bez limitu i brak banerów na Androidzie w czasie płatnego dostępu.",
       "how_title": "Jak to działa", "steps_note": "Anulowanie w aplikacji zamyka tylko powiadomienie w telefonie i nie odrzuca meczu Dota 2.", "guide_link": "Poradnik: jak zaakceptować mecz Dota 2 z telefonu",
       "steps": [
         {"title": "Zainstaluj agenta desktopowego", "text": "Pozostaje aktywny na komputerze z Windows podczas wyszukiwania meczu.", "alt": "Aplikacja ReAccept połączona i wykrywająca Dota 2"},
@@ -213,7 +285,7 @@
         {"question": "Czy mogę dostać bana?", "answer": "ReAccept nie odczytuje pamięci gry i nie automatyzuje rozgrywki. Lokalnie wykrywa potwierdzenie gotowości i wykonuje tylko zlecone działanie. Nie możemy zagwarantować interpretacji zasad anti-cheat."},
         {"question": "Czy działa z innym językiem Dota 2?", "answer": "Tak. Wykrywanie nie zależy od języka ani od odczytywania tekstu."},
         {"question": "Czy działa przy zablokowanym telefonie?", "answer": "Tak, jeśli zezwolisz ReAccept na powiadomienia i działanie w tle."},
-        {"question": "Co jest bezpłatne?", "answer": "Powiadomienia o meczach są zawsze bezpłatne. Otrzymujesz trzy zdalne akceptacje; później kolejne wymagają subskrypcji."}
+        {"question": "Co jest bezpłatne?", "answer": "Powiadomienia są bezpłatne. Na start masz 8 zdalnych akceptacji. Na Androidzie możesz zdobyć więcej, a z Premium akceptować bez limitu."}
       ],
       "windows_description": "Instalator z automatycznymi aktualizacjami dla Windows 10/11 64-bit.", "android_description": "Bezpiecznie zainstaluj ReAccept z Google Play i otrzymuj automatyczne aktualizacje."
     },
@@ -228,7 +300,7 @@
         {"title": "Zaakceptuj mecz z telefonu", "text": "Dotknij Akceptuj w powiadomieniu, aplikacji Android lub czacie Telegram.", "alt": ""}
       ],
       "requirements_title": "Co musi pozostać uruchomione?", "requirements_one": "Komputer z Windows musi być włączony, online i uruchamiać agenta ReAccept. Dota 2 musi pozostać otwarta podczas wyszukiwania.", "requirements_two": "Agent wykrywa potwierdzenie lokalnie. Nie odczytuje pamięci gry ani nie wstrzykuje kodu do Dota 2.",
-      "choices_title": "Android lub Telegram", "choices_one": "Android zapewnia push, dialog w aplikacji, zakupy i zdalne działania.", "choices_two": "Możesz też połączyć Telegram z desktopu. Powiadomienia są bezpłatne; po trzech zdalnych akceptacjach nielimitowane użycie wymaga subskrypcji.",
+      "choices_title": "Android lub Telegram", "choices_one": "Android zapewnia push, dialog w aplikacji, zakupy i zdalne działania.", "choices_two": "Możesz też połączyć Telegram z desktopu. Powiadomienia są bezpłatne. Na start masz 8 zdalnych akceptacji. Na Androidzie możesz zdobyć więcej, a z Premium akceptować bez limitu.",
       "setup_title": "Skonfiguruj ReAccept", "setup_intro": "Zainstaluj agenta Windows, sparuj Android lub Telegram i wykonaj test przed następnym wyszukiwaniem.", "go_downloads": "Przejdź do pobierania", "full_setup": "Zobacz pełną konfigurację"
     }
   },
@@ -242,8 +314,26 @@
       "consent_decline": "Recusar", "consent_accept": "Permitir medição", "consent_settings": "Configurações de medição"
     },
     "home": {
-      "title": "ReAccept — Aceite partidas de Dota 2 pelo celular", "description": "Receba notificações e aceite partidas de Dota 2, convites de grupo ou inicie o jogo remotamente no seu próprio PC.", "offer_description": "Grátis: 3 aceites remotos no total. Assinatura: aceites remotos ilimitados.",
-      "tagline": "Companion remoto para Dota 2", "subhead": "Receba avisos, aceite partidas e convites e inicie Dota 2 remotamente pelo seu PC pareado.", "trial_note": "Experimente grátis — 3 aceites remotos sem criar outra conta.", "telegram_note": "Você também pode vincular o Telegram pelo aplicativo desktop.", "hero_alt": "ReAccept mostra uma partida de Dota 2 encontrada e o botão Aceitar",
+      "title": "ReAccept — Aceite partidas de Dota 2 pelo celular", "description": "Receba notificações e aceite partidas de Dota 2, convites de grupo ou inicie o jogo remotamente no seu próprio PC.", "offer_description": "As notificações são grátis. Comece com 8 aceites remotos, ganhe mais no Android ou aceite sem limites com o Premium.",
+      "tagline": "Companion remoto para Dota 2", "subhead": "Receba avisos, aceite partidas e convites e inicie Dota 2 remotamente pelo seu PC pareado.", "trial_note": "Comece com 8 aceites remotos grátis.", "telegram_note": "Você também pode vincular o Telegram pelo aplicativo desktop.", "hero_alt": "ReAccept mostra uma partida de Dota 2 encontrada e o botão Aceitar",
+      "invite_link": "Tem um código de convite?",
+      "invite_title": "Convide um amigo e ganhem até 7 dias de Premium cada um",
+      "invite_send": "Enviar um código",
+      "invite_send_text": "Pareie o celular ou vincule o Telegram. No ReAccept para Windows, selecione “Convidar um amigo” → “Obter código de convite”. Envie em particular. O código é de uso único e expira em 72 horas.",
+      "invite_use": "Usar um código",
+      "invite_use_text": "Digite um código válido no app para Windows durante a configuração ou até 12 horas após registrar o PC. Aceite uma partida de Dota 2 pelo app Android ou Telegram vinculado.",
+      "invite_activation": "O primeiro aceite remoto bem-sucedido após inserir o código ativa o convite. Só parear não basta.",
+      "invite_rules": "Regras e limites",
+      "invite_limits": "Um convite por PC novo. Não é possível convidar a si mesmo nem resgatar outro convite na mesma conta. Quem convida pode ganhar bônus por duas ativações em qualquer período de 30 dias.",
+      "invite_time": "Você pode acumular até 90 dias não usados. Se tiver 88, pode ganhar mais 2. O tempo corre mesmo offline e fica pausado durante o acesso pago.",
+      "rewards_title": "Mais aceites remotos no Android",
+      "rewards_text": "Quando restarem 6 aceites ou menos, você poderá ver a opção de assistir a um anúncio. Assista até o fim para ganhar até 2 aceites após a verificação. Os anúncios podem repor seu saldo até 8.",
+      "free_label": "Grátis",
+      "free_text": "As notificações de partida continuam grátis. Você começa com 8 aceites remotos. Podem aparecer banners no Android.",
+      "bonus_label": "Premium por convite",
+      "bonus_text": "Aceites remotos ilimitados durante os dias de bônus. Os banners ainda podem aparecer no Android.",
+      "paid_label": "Premium pago",
+      "paid_text": "Aceites remotos ilimitados e sem banners no Android enquanto o plano pago estiver ativo.",
       "how_title": "Como funciona", "steps_note": "Cancelar no app fecha apenas o aviso no celular e não recusa a partida de Dota 2.", "guide_link": "Guia completo para aceitar uma partida de Dota 2 pelo celular",
       "steps": [
         {"title": "Instale o agente desktop", "text": "Ele permanece ativo no PC Windows enquanto você busca uma partida.", "alt": "Aplicativo desktop ReAccept conectado e detectando Dota 2"},
@@ -270,7 +360,7 @@
         {"question": "Isso pode causar banimento?", "answer": "ReAccept não lê a memória nem automatiza a jogabilidade. Ele detecta o ready check localmente e executa apenas a ação solicitada. Não podemos garantir interpretações de políticas anticheat."},
         {"question": "Funciona se Dota 2 não estiver em inglês?", "answer": "Sim. A detecção não depende do idioma nem da leitura de texto."},
         {"question": "Funciona com o celular bloqueado?", "answer": "Sim, se notificações e atividade em segundo plano estiverem permitidas para ReAccept."},
-        {"question": "O que é grátis?", "answer": "As notificações são sempre grátis. Três aceites remotos estão incluídos; depois disso é necessária uma assinatura para continuar aceitando remotamente."}
+        {"question": "O que é grátis?", "answer": "As notificações são grátis. Comece com 8 aceites remotos, ganhe mais no Android ou aceite sem limites com o Premium."}
       ],
       "windows_description": "Instalador com atualizações automáticas para Windows 10/11 64 bits.", "android_description": "Instale o ReAccept com segurança pelo Google Play e receba atualizações automáticas."
     },
@@ -285,7 +375,7 @@
         {"title": "Aceite pelo celular", "text": "Toque em Aceitar na notificação, no app Android ou no chat do Telegram.", "alt": ""}
       ],
       "requirements_title": "O que precisa continuar ligado?", "requirements_one": "O PC Windows deve ficar ligado, conectado à internet e executando o agente ReAccept. Dota 2 deve permanecer aberto durante a busca.", "requirements_two": "O agente detecta o ready check localmente. Ele não lê memória nem injeta código em Dota 2.",
-      "choices_title": "Android ou Telegram", "choices_one": "Android oferece push, diálogo no app, compras e ações remotas.", "choices_two": "Você também pode vincular o Telegram pelo desktop. Notificações são grátis; depois de três aceites remotos, o uso ilimitado requer assinatura.",
+      "choices_title": "Android ou Telegram", "choices_one": "Android oferece push, diálogo no app, compras e ações remotas.", "choices_two": "Você também pode vincular o Telegram pelo desktop. As notificações são grátis. Comece com 8 aceites remotos, ganhe mais no Android ou aceite sem limites com o Premium.",
       "setup_title": "Configure o ReAccept", "setup_intro": "Instale o agente Windows, pareie Android ou Telegram e faça um teste antes da próxima busca.", "go_downloads": "Ir para downloads", "full_setup": "Ver configuração completa"
     }
   },
@@ -299,8 +389,26 @@
       "consent_decline": "Отклонить", "consent_accept": "Разрешить измерение", "consent_settings": "Настройки измерения"
     },
     "home": {
-      "title": "ReAccept — Принять матч Dota 2 с телефона", "description": "Получайте уведомления и принимайте найденные матчи Dota 2 и приглашения в группу или запускайте игру удалённо на своём ПК.", "offer_description": "Бесплатно: всего 3 удалённых принятия. Подписка: неограниченные удалённые принятия.",
-      "tagline": "Удалённый помощник для Dota 2", "subhead": "Получайте уведомления, принимайте найденные матчи и приглашения в группу и запускайте Dota 2 через привязанный компьютер.", "trial_note": "Попробуйте бесплатно — 3 удалённых принятия без отдельного аккаунта.", "telegram_note": "Вместо Android-приложения можно привязать Telegram в приложении для Windows.", "hero_alt": "ReAccept показывает найденный матч Dota 2 и кнопку Принять",
+      "title": "ReAccept — Принять матч Dota 2 с телефона", "description": "Получайте уведомления и принимайте найденные матчи Dota 2 и приглашения в группу или запускайте игру удалённо на своём ПК.", "offer_description": "Уведомления бесплатны. На старте доступно 8 удалённых принятий. На Android можно получить дополнительные, а с Premium принимать матчи без ограничений.",
+      "tagline": "Удалённый помощник для Dota 2", "subhead": "Получайте уведомления, принимайте найденные матчи и приглашения в группу и запускайте Dota 2 через привязанный компьютер.", "trial_note": "Первые 8 матчей можно принять удалённо бесплатно.", "telegram_note": "Вместо Android-приложения можно привязать Telegram в приложении для Windows.", "hero_alt": "ReAccept показывает найденный матч Dota 2 и кнопку Принять",
+      "invite_link": "Есть код приглашения?",
+      "invite_title": "Пригласите друга и получите до 7 дней Premium каждый",
+      "invite_send": "Как отправить код",
+      "invite_send_text": "Привяжите телефон или Telegram. В ReAccept для Windows выберите «Пригласить друга» → «Получить код приглашения». Отправьте код в личном сообщении. Код одноразовый и действует 72 часа.",
+      "invite_use": "Как использовать код",
+      "invite_use_text": "Введите действующий код в приложении для Windows при настройке или в течение 12 часов после регистрации ПК. Примите матч Dota 2 через привязанное приложение Android или Telegram.",
+      "invite_activation": "Приглашение активируется, когда вы впервые после ввода кода успешно примете матч удалённо. Одной привязки недостаточно.",
+      "invite_rules": "Правила и ограничения",
+      "invite_limits": "На новом ПК можно использовать одно приглашение. Нельзя пригласить себя или повторно принять приглашение на том же аккаунте. Отправитель получает бонус максимум за две активации за любые 30 дней.",
+      "invite_time": "Можно накопить до 90 неиспользованных дней. Если осталось 88, можно получить ещё 2. Время идёт даже офлайн, но приостанавливается на период оплаченного доступа.",
+      "rewards_title": "Как получить больше принятий на Android",
+      "rewards_text": "Когда остаётся 6 принятий или меньше, может появиться предложение посмотреть рекламу. Досмотрите её до конца, чтобы после проверки получить до 2 принятий. Так можно пополнить баланс до 8.",
+      "free_label": "Бесплатно",
+      "free_text": "Уведомления о матчах всегда бесплатны. На старте доступно 8 удалённых принятий. На Android возможны баннеры.",
+      "bonus_label": "Premium за приглашение",
+      "bonus_text": "В бонусные дни можно принимать матчи без ограничений. На Android по-прежнему могут появляться баннеры.",
+      "paid_label": "Платный Premium",
+      "paid_text": "Пока действует оплаченный тариф, можно принимать матчи без ограничений и без баннеров на Android.",
       "how_title": "Как это работает", "steps_note": "Кнопка Отмена в приложении закрывает уведомление на телефоне, но не отклоняет матч Dota 2.", "guide_link": "Подробная инструкция: как принять матч Dota 2 с телефона",
       "steps": [
         {"title": "Установите приложение для Windows", "text": "Оно остаётся запущенным на вашем ПК во время поиска матча.", "alt": "Приложение ReAccept подключено и обнаружило Dota 2"},
@@ -327,7 +435,7 @@
         {"question": "Могут ли за это заблокировать?", "answer": "ReAccept не читает память игры и не автоматизирует игровой процесс. Он локально обнаруживает ready check и выполняет только запрошенное вами действие. Мы не можем гарантировать трактовку правил античита."},
         {"question": "Работает ли с Dota 2 не на английском?", "answer": "Да. Обнаружение ready check не зависит от языка и не читает текст."},
         {"question": "Работает ли при заблокированном телефоне?", "answer": "Да, если для ReAccept разрешены уведомления и фоновая работа."},
-        {"question": "Что доступно бесплатно?", "answer": "Уведомления о матчах всегда бесплатны. Также доступны три удалённых принятия; после них для дальнейшего принятия нужна подписка."}
+        {"question": "Что доступно бесплатно?", "answer": "Уведомления бесплатны. На старте доступно 8 удалённых принятий. На Android можно получить дополнительные, а с Premium принимать матчи без ограничений."}
       ],
       "windows_description": "Установщик с автоматическими обновлениями для 64-битных Windows 10/11.", "android_description": "Безопасно установите ReAccept из Google Play и получайте автоматические обновления."
     },
@@ -342,7 +450,7 @@
         {"title": "Примите матч с телефона", "text": "Нажмите Принять в уведомлении Android, приложении или чате Telegram.", "alt": ""}
       ],
       "requirements_title": "Что должно оставаться включённым?", "requirements_one": "Компьютер Windows должен быть включён, подключён к интернету и запускать ReAccept. Dota 2 должна оставаться открытой во время поиска.", "requirements_two": "Приложение обнаруживает ready check локально. Оно не читает память игры и не внедряет код в Dota 2.",
-      "choices_title": "Android или Telegram", "choices_one": "Android предоставляет push-уведомления, диалог в приложении, покупки и удалённые действия.", "choices_two": "Можно вместо этого привязать Telegram. Уведомления бесплатны; после трёх удалённых принятий для неограниченного использования нужна подписка.",
+      "choices_title": "Android или Telegram", "choices_one": "Android предоставляет push-уведомления, диалог в приложении, покупки и удалённые действия.", "choices_two": "Можно вместо этого привязать Telegram. Уведомления бесплатны. На старте доступно 8 удалённых принятий. На Android можно получить дополнительные, а с Premium принимать матчи без ограничений.",
       "setup_title": "Настройте ReAccept", "setup_intro": "Установите приложение Windows, привяжите Android или Telegram и выполните тест перед следующим поиском.", "go_downloads": "Перейти к загрузкам", "full_setup": "Посмотреть полную настройку"
     }
   },
@@ -356,8 +464,26 @@
       "consent_decline": "Reddet", "consent_accept": "Ölçüme izin ver", "consent_settings": "Ölçüm ayarları"
     },
     "home": {
-      "title": "ReAccept — Dota 2 maçını telefondan kabul et", "description": "Dota 2 maçları ve parti davetleri için bildirim al, kabul et veya oyunu kendi bilgisayarında uzaktan başlat.", "offer_description": "Ücretsiz: toplam 3 uzaktan kabul. Abonelik: sınırsız uzaktan kabul.",
-      "tagline": "Dota 2 için uzaktan companion", "subhead": "Bildirim al, bulunan maçları ve parti davetlerini kabul et, Dota 2'yi eşleştirdiğin bilgisayarda uzaktan başlat.", "trial_note": "Ücretsiz dene — ek hesap açmadan 3 uzaktan kabul.", "telegram_note": "Android uygulaması yerine masaüstü uygulamasından Telegram'ı da bağlayabilirsin.", "hero_alt": "ReAccept bulunan Dota 2 maçını ve Kabul Et düğmesini gösteriyor",
+      "title": "ReAccept — Dota 2 maçını telefondan kabul et", "description": "Dota 2 maçları ve parti davetleri için bildirim al, kabul et veya oyunu kendi bilgisayarında uzaktan başlat.", "offer_description": "Bildirimler ücretsizdir. 8 uzaktan kabul hakkıyla başla, Android’de daha fazla hak kazan veya Premium ile sınırsız kabul et.",
+      "tagline": "Dota 2 için uzaktan companion", "subhead": "Bildirim al, bulunan maçları ve parti davetlerini kabul et, Dota 2'yi eşleştirdiğin bilgisayarda uzaktan başlat.", "trial_note": "8 ücretsiz uzaktan kabulle başla.", "telegram_note": "Android uygulaması yerine masaüstü uygulamasından Telegram'ı da bağlayabilirsin.", "hero_alt": "ReAccept bulunan Dota 2 maçını ve Kabul Et düğmesini gösteriyor",
+      "invite_link": "Davet kodun var mı?",
+      "invite_title": "Arkadaşını davet et, ikiniz de 7 güne kadar Premium kazanın",
+      "invite_send": "Kod gönder",
+      "invite_send_text": "Telefonunu eşleştir veya Telegram’ı bağla. Windows için ReAccept’te “Arkadaşını davet et” → “Davet kodu al” yolunu izle. Kodu özel mesajla gönder. Tek kullanımlıktır ve 72 saat geçerlidir.",
+      "invite_use": "Kod kullan",
+      "invite_use_text": "Geçerli kodu Windows uygulamasında kurulum sırasında veya bilgisayarı kaydettikten sonraki 12 saat içinde gir. Bağlı Android uygulaması veya Telegram üzerinden bir Dota 2 maçını kabul et.",
+      "invite_activation": "Kodu girdikten sonra uzaktan başarıyla kabul ettiğin ilk maç daveti etkinleştirir. Tek başına eşleştirme yeterli değildir.",
+      "invite_rules": "Ödül kuralları ve sınırlar",
+      "invite_limits": "Her yeni bilgisayarda tek davet kullanılabilir. Kendini davet edemez veya aynı hesapla ikinci bir davet kullanamazsın. Davet eden kişi herhangi bir 30 günlük dönemde iki etkinleştirmeden ödül kazanabilir.",
+      "invite_time": "90 güne kadar kullanılmamış bonus biriktirebilirsin. 88 günün varsa 2 gün daha kazanabilirsin. Süre çevrimdışıyken de işler, ücretli erişim sırasında durur.",
+      "rewards_title": "Android’de daha fazla uzaktan kabul",
+      "rewards_text": "6 veya daha az hakkın kaldığında reklam izleme seçeneği çıkabilir. Reklamı sonuna kadar izlersen doğrulamadan sonra 2 hakka kadar kazanabilirsin. Reklamlarla bakiyeni 8’e kadar tamamlayabilirsin.",
+      "free_label": "Ücretsiz",
+      "free_text": "Maç bildirimleri ücretsiz kalır. 8 uzaktan kabul hakkıyla başlarsın. Android’de banner reklamlar görünebilir.",
+      "bonus_label": "Davetle Premium",
+      "bonus_text": "Bonus günlerinde sınırsız uzaktan kabul. Android’de banner reklamlar görünmeye devam edebilir.",
+      "paid_label": "Ücretli Premium",
+      "paid_text": "Ücretli planın etkinken sınırsız uzaktan kabul ve Android’de bannersız kullanım.",
       "how_title": "Nasıl çalışır", "steps_note": "Uygulamadaki İptal yalnızca telefondaki bildirimi kapatır; Dota 2 maçını reddetmez.", "guide_link": "Dota 2 maçını telefondan kabul etme rehberi",
       "steps": [
         {"title": "Masaüstü aracını kur", "text": "Maç ararken Windows bilgisayarında çalışmaya devam eder.", "alt": "ReAccept masaüstü uygulaması bağlı ve Dota 2 algılandı"},
@@ -384,7 +510,7 @@
         {"question": "Bu yüzden yasaklanabilir miyim?", "answer": "ReAccept oyun belleğini okumaz ve oynanışı otomatikleştirmez. Ready check'i yerel olarak algılar ve yalnızca istediğin girdiyi uygular. Anti-cheat politikaları konusunda garanti veremeyiz."},
         {"question": "Dota 2 İngilizce değilse çalışır mı?", "answer": "Evet. Algılama dile bağlı değildir ve metin okumaz."},
         {"question": "Telefon kilitliyken çalışır mı?", "answer": "Evet, ReAccept için bildirimlere ve arka plan etkinliğine izin verirsen."},
-        {"question": "Neler ücretsiz?", "answer": "Maç bildirimleri her zaman ücretsizdir. Üç uzaktan kabul dahildir; sonrasında uzaktan kabul için abonelik gerekir."}
+        {"question": "Neler ücretsiz?", "answer": "Bildirimler ücretsizdir. 8 uzaktan kabul hakkıyla başla, Android’de daha fazla hak kazan veya Premium ile sınırsız kabul et."}
       ],
       "windows_description": "64 bit Windows 10/11 için otomatik güncellemeli kurulum.", "android_description": "ReAccept'i Google Play'den güvenle yükle ve otomatik güncellemeleri al."
     },
@@ -399,7 +525,7 @@
         {"title": "Maçı telefondan kabul et", "text": "Android bildiriminde, uygulamada veya Telegram sohbetinde Kabul Et'e dokun.", "alt": ""}
       ],
       "requirements_title": "Neler açık kalmalı?", "requirements_one": "Windows bilgisayarın açık, internete bağlı ve ReAccept çalışır durumda olmalı. Eşleştirme sırasında Dota 2 açık kalmalı.", "requirements_two": "Araç ready check'i yerel olarak algılar. Oyun belleğini okumaz ve Dota 2'ye kod enjekte etmez.",
-      "choices_title": "Android veya Telegram", "choices_one": "Android push bildirimleri, uygulama içi iletişim kutusu, satın alma ve uzaktan işlemler sunar.", "choices_two": "Telegram'ı masaüstünden de bağlayabilirsin. Bildirimler ücretsizdir; üç uzaktan kabulden sonra sınırsız kullanım abonelik gerektirir.",
+      "choices_title": "Android veya Telegram", "choices_one": "Android push bildirimleri, uygulama içi iletişim kutusu, satın alma ve uzaktan işlemler sunar.", "choices_two": "Telegram'ı masaüstünden de bağlayabilirsin. Bildirimler ücretsizdir. 8 uzaktan kabul hakkıyla başla, Android’de daha fazla hak kazan veya Premium ile sınırsız kabul et.",
       "setup_title": "ReAccept'i kur", "setup_intro": "Windows aracını kur, Android veya Telegram'ı eşleştir ve sonraki aramadan önce bir test yap.", "go_downloads": "İndirmelere git", "full_setup": "Tam kurulumu gör"
     }
   },
@@ -413,8 +539,26 @@
       "consent_decline": "Відхилити", "consent_accept": "Дозволити вимірювання", "consent_settings": "Налаштування вимірювання"
     },
     "home": {
-      "title": "ReAccept — Прийняти матч Dota 2 з телефона", "description": "Отримуйте сповіщення та приймайте знайдені матчі Dota 2 і запрошення до групи або запускайте гру віддалено на власному ПК.", "offer_description": "Безкоштовно: загалом 3 віддалені прийняття. Підписка: необмежені віддалені прийняття.",
-      "tagline": "Віддалений помічник для Dota 2", "subhead": "Отримуйте сповіщення, приймайте матчі й запрошення та запускайте Dota 2 через прив'язаний комп'ютер.", "trial_note": "Спробуйте безкоштовно — 3 віддалені прийняття без окремого акаунта.", "telegram_note": "Замість Android-застосунку можна прив'язати Telegram у застосунку для Windows.", "hero_alt": "ReAccept показує знайдений матч Dota 2 і кнопку Прийняти",
+      "title": "ReAccept — Прийняти матч Dota 2 з телефона", "description": "Отримуйте сповіщення та приймайте знайдені матчі Dota 2 і запрошення до групи або запускайте гру віддалено на власному ПК.", "offer_description": "Сповіщення безкоштовні. На старті доступно 8 віддалених прийнять. На Android можна отримати додаткові, а з Premium приймати матчі без обмежень.",
+      "tagline": "Віддалений помічник для Dota 2", "subhead": "Отримуйте сповіщення, приймайте матчі й запрошення та запускайте Dota 2 через прив'язаний комп'ютер.", "trial_note": "Перші 8 матчів можна прийняти віддалено безкоштовно.", "telegram_note": "Замість Android-застосунку можна прив'язати Telegram у застосунку для Windows.", "hero_alt": "ReAccept показує знайдений матч Dota 2 і кнопку Прийняти",
+      "invite_link": "Маєте код запрошення?",
+      "invite_title": "Запросіть друга й отримайте до 7 днів Premium кожен",
+      "invite_send": "Як надіслати код",
+      "invite_send_text": "Прив’яжіть телефон або Telegram. У ReAccept для Windows виберіть «Запросити друга» → «Отримати код запрошення». Надішліть код приватним повідомленням. Він одноразовий і діє 72 години.",
+      "invite_use": "Як використати код",
+      "invite_use_text": "Введіть чинний код у застосунку для Windows під час налаштування або протягом 12 годин після реєстрації ПК. Прийміть матч Dota 2 через прив’язаний застосунок Android або Telegram.",
+      "invite_activation": "Запрошення активується, коли ви вперше після введення коду успішно приймете матч віддалено. Самої прив’язки недостатньо.",
+      "invite_rules": "Правила й обмеження",
+      "invite_limits": "Одне запрошення на новий ПК. Не можна запросити себе або повторно скористатися запрошенням із того самого акаунта. Відправник може отримати бонус за дві активації протягом будь-яких 30 днів.",
+      "invite_time": "Можна накопичити до 90 невикористаних днів. Якщо залишилося 88, можна отримати ще 2. Час спливає навіть офлайн, але відлік зупиняється на період оплаченого доступу.",
+      "rewards_title": "Більше віддалених прийнять на Android",
+      "rewards_text": "Коли залишається 6 прийнять або менше, може з’явитися пропозиція переглянути рекламу. Перегляньте її до кінця, щоб після перевірки отримати до 2 прийнять. Так можна поповнити баланс до 8.",
+      "free_label": "Безкоштовно",
+      "free_text": "Сповіщення про матчі завжди безкоштовні. На старті доступно 8 віддалених прийнять. На Android можливі банери.",
+      "bonus_label": "Premium за запрошення",
+      "bonus_text": "У бонусні дні можна приймати матчі без обмежень. На Android і далі можуть з’являтися банери.",
+      "paid_label": "Платний Premium",
+      "paid_text": "Поки діє оплачений тариф, можна приймати матчі без обмежень і без банерів на Android.",
       "how_title": "Як це працює", "steps_note": "Кнопка Скасувати в застосунку закриває сповіщення на телефоні, але не відхиляє матч Dota 2.", "guide_link": "Докладна інструкція: як прийняти матч Dota 2 з телефона",
       "steps": [
         {"title": "Установіть застосунок для Windows", "text": "Він працює на вашому ПК під час пошуку матчу.", "alt": "Застосунок ReAccept підключений і виявив Dota 2"},
@@ -441,7 +585,7 @@
         {"question": "Чи можуть за це заблокувати?", "answer": "ReAccept не читає пам'ять гри й не автоматизує ігровий процес. Він локально виявляє ready check і виконує лише запитану вами дію. Ми не можемо гарантувати трактування правил античита."},
         {"question": "Чи працює Dota 2 не англійською?", "answer": "Так. Виявлення ready check не залежить від мови й не читає текст."},
         {"question": "Чи працює із заблокованим телефоном?", "answer": "Так, якщо для ReAccept дозволені сповіщення та фонова робота."},
-        {"question": "Що доступно безкоштовно?", "answer": "Сповіщення про матчі завжди безкоштовні. Також доступні три віддалені прийняття; після них потрібна підписка."}
+        {"question": "Що доступно безкоштовно?", "answer": "Сповіщення безкоштовні. На старті доступно 8 віддалених прийнять. На Android можна отримати додаткові, а з Premium приймати матчі без обмежень."}
       ],
       "windows_description": "Інсталятор з автоматичними оновленнями для 64-бітних Windows 10/11.", "android_description": "Безпечно встановіть ReAccept із Google Play і отримуйте автоматичні оновлення."
     },
@@ -456,7 +600,7 @@
         {"title": "Прийміть матч із телефона", "text": "Натисніть Прийняти у сповіщенні Android, застосунку або чаті Telegram.", "alt": ""}
       ],
       "requirements_title": "Що має залишатися ввімкненим?", "requirements_one": "Комп'ютер Windows має бути ввімкнений, підключений до інтернету та запускати ReAccept. Dota 2 має залишатися відкритою під час пошуку.", "requirements_two": "Застосунок виявляє ready check локально. Він не читає пам'ять гри та не впроваджує код у Dota 2.",
-      "choices_title": "Android або Telegram", "choices_one": "Android надає push-сповіщення, діалог у застосунку, покупки та віддалені дії.", "choices_two": "Також можна прив'язати Telegram. Сповіщення безкоштовні; після трьох віддалених прийнять для необмеженого використання потрібна підписка.",
+      "choices_title": "Android або Telegram", "choices_one": "Android надає push-сповіщення, діалог у застосунку, покупки та віддалені дії.", "choices_two": "Також можна прив'язати Telegram. Сповіщення безкоштовні. На старті доступно 8 віддалених прийнять. На Android можна отримати додаткові, а з Premium приймати матчі без обмежень.",
       "setup_title": "Налаштуйте ReAccept", "setup_intro": "Установіть застосунок Windows, прив'яжіть Android або Telegram і виконайте тест перед наступним пошуком.", "go_downloads": "Перейти до завантажень", "full_setup": "Переглянути повне налаштування"
     }
   },
@@ -470,8 +614,26 @@
       "consent_decline": "Từ chối", "consent_accept": "Cho phép đo lường", "consent_settings": "Cài đặt đo lường"
     },
     "home": {
-      "title": "ReAccept — Chấp nhận trận Dota 2 bằng điện thoại", "description": "Nhận thông báo và chấp nhận trận Dota 2, lời mời tổ đội hoặc khởi chạy trò chơi từ xa trên chính PC của bạn.", "offer_description": "Miễn phí: tổng cộng 3 lần chấp nhận từ xa. Thuê bao: chấp nhận từ xa không giới hạn.",
-      "tagline": "Ứng dụng đồng hành từ xa cho Dota 2", "subhead": "Nhận thông báo, chấp nhận trận và lời mời tổ đội, đồng thời khởi chạy Dota 2 từ xa qua PC đã ghép nối.", "trial_note": "Dùng thử miễn phí — 3 lần chấp nhận từ xa, không cần tài khoản bổ sung.", "telegram_note": "Bạn cũng có thể liên kết Telegram từ ứng dụng desktop thay cho Android.", "hero_alt": "ReAccept hiển thị trận Dota 2 đã tìm thấy và nút Chấp nhận",
+      "title": "ReAccept — Chấp nhận trận Dota 2 bằng điện thoại", "description": "Nhận thông báo và chấp nhận trận Dota 2, lời mời tổ đội hoặc khởi chạy trò chơi từ xa trên chính PC của bạn.", "offer_description": "Thông báo miễn phí. Bạn có 8 lượt nhận trận từ xa ban đầu, có thể kiếm thêm trên Android hoặc nhận trận không giới hạn với Premium.",
+      "tagline": "Ứng dụng đồng hành từ xa cho Dota 2", "subhead": "Nhận thông báo, chấp nhận trận và lời mời tổ đội, đồng thời khởi chạy Dota 2 từ xa qua PC đã ghép nối.", "trial_note": "Bắt đầu với 8 lượt nhận trận từ xa miễn phí.", "telegram_note": "Bạn cũng có thể liên kết Telegram từ ứng dụng desktop thay cho Android.", "hero_alt": "ReAccept hiển thị trận Dota 2 đã tìm thấy và nút Chấp nhận",
+      "invite_link": "Bạn có mã mời?",
+      "invite_title": "Mời bạn bè để mỗi người nhận tới 7 ngày Premium",
+      "invite_send": "Gửi mã",
+      "invite_send_text": "Ghép nối điện thoại hoặc liên kết Telegram. Trong ReAccept trên Windows, chọn “Mời bạn bè” → “Lấy mã mời”. Gửi mã qua tin nhắn riêng. Mã chỉ dùng một lần và hết hạn sau 72 giờ.",
+      "invite_use": "Dùng mã",
+      "invite_use_text": "Nhập mã hợp lệ trong ứng dụng Windows khi thiết lập hoặc trong vòng 12 giờ sau khi đăng ký PC. Nhận một trận Dota 2 qua ứng dụng Android hoặc Telegram đã liên kết.",
+      "invite_activation": "Lần nhận trận từ xa thành công đầu tiên sau khi nhập mã sẽ kích hoạt lời mời. Chỉ ghép nối thôi thì chưa đủ.",
+      "invite_rules": "Quy tắc và giới hạn",
+      "invite_limits": "Mỗi PC mới chỉ dùng được một lời mời. Bạn không thể tự mời mình hoặc dùng thêm lời mời trên cùng tài khoản. Người mời được thưởng tối đa hai lần kích hoạt trong bất kỳ khoảng 30 ngày nào.",
+      "invite_time": "Bạn có thể tích lũy tối đa 90 ngày chưa dùng. Nếu còn 88 ngày, bạn có thể nhận thêm 2 ngày. Thời gian vẫn trôi khi ngoại tuyến và tạm dừng khi gói trả phí còn hiệu lực.",
+      "rewards_title": "Thêm lượt nhận trận từ xa trên Android",
+      "rewards_text": "Khi còn 6 lượt trở xuống, bạn có thể thấy tùy chọn xem quảng cáo. Xem hết để nhận thêm tối đa 2 lượt sau khi xác minh. Quảng cáo có thể bổ sung số lượt lên tối đa 8.",
+      "free_label": "Miễn phí",
+      "free_text": "Thông báo trận đấu luôn miễn phí. Bạn có 8 lượt nhận trận từ xa ban đầu. Android có thể hiện quảng cáo biểu ngữ.",
+      "bonus_label": "Premium từ lời mời",
+      "bonus_text": "Nhận trận từ xa không giới hạn trong những ngày thưởng. Android vẫn có thể hiện quảng cáo biểu ngữ.",
+      "paid_label": "Premium trả phí",
+      "paid_text": "Nhận trận từ xa không giới hạn và không có quảng cáo biểu ngữ trên Android khi gói trả phí còn hiệu lực.",
       "how_title": "Cách hoạt động", "steps_note": "Hủy trong ứng dụng chỉ đóng thông báo trên điện thoại, không từ chối trận Dota 2.", "guide_link": "Hướng dẫn chấp nhận trận Dota 2 bằng điện thoại",
       "steps": [
         {"title": "Cài ứng dụng desktop", "text": "Ứng dụng tiếp tục chạy trên PC Windows trong lúc bạn tìm trận.", "alt": "Ứng dụng desktop ReAccept đã kết nối và phát hiện Dota 2"},
@@ -498,7 +660,7 @@
         {"question": "Việc này có thể khiến tôi bị cấm không?", "answer": "ReAccept không đọc bộ nhớ trò chơi và không tự động hóa lối chơi. Ứng dụng phát hiện ready check cục bộ và chỉ thực hiện thao tác bạn yêu cầu. Chúng tôi không thể đảm bảo cách áp dụng chính sách chống gian lận."},
         {"question": "Có hoạt động nếu Dota 2 không dùng tiếng Anh không?", "answer": "Có. Việc phát hiện không phụ thuộc ngôn ngữ và không đọc văn bản."},
         {"question": "Có hoạt động khi điện thoại bị khóa không?", "answer": "Có, nếu bạn cho phép ReAccept gửi thông báo và chạy nền."},
-        {"question": "Nội dung nào miễn phí?", "answer": "Thông báo trận luôn miễn phí. Bạn có ba lần chấp nhận từ xa; sau đó cần thuê bao để tiếp tục chấp nhận từ xa."}
+        {"question": "Nội dung nào miễn phí?", "answer": "Thông báo miễn phí. Bạn có 8 lượt nhận trận từ xa ban đầu, có thể kiếm thêm trên Android hoặc nhận trận không giới hạn với Premium."}
       ],
       "windows_description": "Trình cài đặt có cập nhật tự động cho Windows 10/11 64-bit.", "android_description": "Cài đặt ReAccept an toàn từ Google Play và nhận các bản cập nhật tự động."
     },
@@ -513,7 +675,7 @@
         {"title": "Chấp nhận trận bằng điện thoại", "text": "Nhấn Chấp nhận trong thông báo Android, ứng dụng hoặc cuộc trò chuyện Telegram.", "alt": ""}
       ],
       "requirements_title": "Những gì phải tiếp tục chạy?", "requirements_one": "PC Windows phải bật, kết nối internet và chạy ReAccept. Dota 2 phải mở trong lúc tìm trận.", "requirements_two": "Ứng dụng phát hiện ready check cục bộ. Nó không đọc bộ nhớ trò chơi hoặc chèn mã vào Dota 2.",
-      "choices_title": "Android hoặc Telegram", "choices_one": "Android cung cấp push notification, hộp thoại trong ứng dụng, giao dịch mua và thao tác từ xa.", "choices_two": "Bạn cũng có thể liên kết Telegram từ desktop. Thông báo miễn phí; sau ba lần chấp nhận từ xa, sử dụng không giới hạn cần thuê bao.",
+      "choices_title": "Android hoặc Telegram", "choices_one": "Android cung cấp push notification, hộp thoại trong ứng dụng, giao dịch mua và thao tác từ xa.", "choices_two": "Bạn cũng có thể liên kết Telegram từ desktop. Thông báo miễn phí. Bạn có 8 lượt nhận trận từ xa ban đầu, có thể kiếm thêm trên Android hoặc nhận trận không giới hạn với Premium.",
       "setup_title": "Thiết lập ReAccept", "setup_intro": "Cài ứng dụng Windows, ghép nối Android hoặc Telegram và thử một lần trước lần tìm trận tiếp theo.", "go_downloads": "Đi đến tải xuống", "full_setup": "Xem hướng dẫn đầy đủ"
     }
   }

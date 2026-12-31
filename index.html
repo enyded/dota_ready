@@ -77,7 +77,7 @@
   <link rel="icon" href="assets/icon.png">
   <link rel="icon" type="image/png" sizes="48x48" href="assets/icon-48.png">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/icon-96.png">
-  <link rel="stylesheet" href="styles.css?rev=20260907-1">
+  <link rel="stylesheet" href="styles.css?rev=20261231-1">
 
   <script type="application/ld+json">
   {
@@ -93,7 +93,7 @@
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Free tier: 3 remote accepts total. Paid subscription: unlimited remote accepts."
+      "description": "Match notifications are free. Start with 8 remote accepts, earn more on Android or get unlimited accepts with Premium."
     }
   }
   </script>
@@ -140,12 +140,12 @@
           <a class="btn btn-primary" href="#download-windows">Download for Windows</a>
           <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.dotaremoteaccept">Get the Android app</a>
         </div>
-        <p class="hero-note">Free to try — 3 remote accepts on us, no account hassle.</p>
+        <p class="hero-note">Start with 8 free remote accepts. <a href="#referrals">Have an invite code?</a></p>
         <p class="hero-note">Prefer Telegram? Link it from the desktop app instead of installing
           anything — see <a href="#faq">FAQ</a>.</p>
       </div>
       <div class="hero-shot">
-        <img src="assets/screenshots/en/app-match-found.png?rev=20260820-1"
+        <img src="assets/screenshots/en/app-match-found.png?rev=198be7e7b4d2"
              alt="ReAccept phone notification for a match found, with an Accept button"
              loading="lazy">
       </div>
@@ -194,7 +194,7 @@
             <h3>Accept from anywhere</h3>
             <p>Tap Accept in the notification or the app. ReAccept securely relays that action
               to the desktop app on your own PC, which completes the ready check.</p>
-            <img class="step-shot" src="assets/screenshots/en/app-match-found.png?rev=20260820-1"
+            <img class="step-shot" src="assets/screenshots/en/app-match-found.png?rev=198be7e7b4d2"
                  alt="ReAccept phone screen with the Match found dialog and Accept button">
           </div>
         </li>
@@ -216,7 +216,7 @@
         optional.</p>
       <div class="callout-sequence">
         <figure>
-          <img src="assets/screenshots/en/app-settings.png?rev=20260820-1"
+          <img src="assets/screenshots/en/app-settings.png?rev=74390cc76e2e"
                alt="ReAccept in-app Settings screen with a Request unrestricted battery use button"
                loading="lazy">
           <figcaption>1. In ReAccept → Settings, request unrestricted battery use</figcaption>
@@ -253,8 +253,7 @@
         </div>
         <div class="feature">
           <h3>Just a notification, or a real accept</h3>
-          <p>Notifications are always on. Your first 3 remote accepts are free — after that,
-            subscribe to keep accepting remotely.</p>
+          <p>Match notifications stay free. On Android, you can also <a href="#rewarded">earn extra accepts</a>.</p>
         </div>
         <div class="feature">
           <h3>Party invites, too</h3>
@@ -273,6 +272,31 @@
       </div>
     </section>
 
+    <section id="referrals" class="section offer" aria-labelledby="invite-title">
+      <h2 id="invite-title">Invite a friend and earn up to 7 Premium days each</h2>
+      <div class="feature-grid">
+        <div class="feature"><h3>Sending a code</h3><p>Pair your phone or link Telegram. In ReAccept for Windows, choose “Invite a friend” → “Get invite code”. Share it privately. It works once and expires after 72 hours.</p></div>
+        <div class="feature"><h3>Using a code</h3><p>Enter a valid code in the Windows app during setup or within 12 hours of registering this PC. Accept a Dota 2 match using your linked Android app or Telegram.</p></div>
+      </div>
+      <p class="activation">Your first successful remote accept after entering the code activates the invite. Pairing alone doesn’t count.</p>
+      <details>
+        <summary>Reward rules and limits</summary>
+        <p>One invite per new PC. You can’t invite yourself or claim another invite with the same account. The sender can earn rewards for two activations in any 30 days.</p>
+        <p>Each person can hold 90 unused days. If you have 88, you can earn 2 more. Bonus time runs even offline and pauses while paid access is active.</p>
+      </details>
+      <a class="btn btn-primary" href="#download-windows">Download for Windows</a>
+    </section>
+
+    <section id="rewarded" class="section offer" aria-labelledby="rewards-title">
+      <h2 id="rewards-title">More remote accepts on Android</h2>
+      <p class="reward-intro">With 6 or fewer accepts left, you may see an offer to watch an ad. Finish it to earn up to 2 more after verification. Ad rewards can top up your balance to 8.</p>
+      <div class="plans">
+        <div class="feature"><h3>Free</h3><p>Match notifications stay free. Start with 8 remote accepts. Android may show banners.</p></div>
+        <div class="feature"><h3>Invite Premium</h3><p>Unlimited remote accepts for your bonus days. Android banners may still appear.</p></div>
+        <div class="feature"><h3>Paid Premium</h3><p>Unlimited remote accepts and no Android banners while your paid plan is active.</p></div>
+      </div>
+    </section>
+
     <section id="privacy" class="section">
       <h2>Privacy &amp; trust</h2>
       <p>Designed for your own devices. ReAccept only controls the desktop app you explicitly
@@ -284,8 +308,8 @@
         cropped preview of the invite dialog (which can include the inviting player's name and
         avatar) is relayed to your phone or Telegram and automatically deleted after 40 days.
         ReAccept does not read game memory, collect general gameplay telemetry, sell personal
-        data, display third-party ads, or use data for personalized advertising or cross-service
-        tracking. Service identifiers, event records, stability
+        data or use data for personalized advertising. Android may show non-personalized
+        ads from Google AdMob. Service identifiers, event records, stability
         diagnostics, and optional purchase records are described in the
         <a href="privacy.html">Privacy Policy</a>.</p>
     </section>
@@ -313,8 +337,7 @@
         <details>
           <summary>Will it work if my phone is locked or the app is closed?</summary>
           <p>Yes, as long as background activity is allowed (see the setup step above). The
-            notification arrives from the background, and accepting from it doesn't require opening
-            the app.</p>
+            notification can arrive in the background. Tapping Accept on the free plan also opens ReAccept.</p>
         </details>
         <details>
           <summary>Does dismissing the notification or tapping Cancel decline the match?</summary>
@@ -324,9 +347,7 @@
         </details>
         <details>
           <summary>What's free vs. paid?</summary>
-          <p>Notifications are always free, for every match. You also get 3 remote accepts free,
-            total. After that, you'll still get the notification, but accepting remotely requires a
-            subscription.</p>
+          <p>Match notifications are free. Start with 8 remote accepts, earn more on Android or get unlimited accepts with Premium. <a href="#rewarded">Compare options</a>.</p>
         </details>
         <details>
           <summary>Do I need the Android app, or can I use Telegram instead?</summary>

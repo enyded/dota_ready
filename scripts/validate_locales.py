@@ -122,6 +122,11 @@ def validate_page(language: str, page: str, failures: list[str]) -> None:
             urlparse(asset).path.endswith("assets/attribution.js") for asset in parser.assets
         ),
     }
+    if page == "home":
+        checks.update({
+            "desktop invite destination": source.count('id="referrals"') == 1 and "#referrals" in parser.links,
+            "Android rewards section": source.count('id="rewarded"') == 1,
+        })
     for name, valid in checks.items():
         if not valid:
             failures.append(f"{path.relative_to(ROOT)}: {name}")

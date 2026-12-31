@@ -36,7 +36,7 @@ LANGUAGE_NAMES = {
     "uk": "Українська",
     "vi": "Tiếng Việt",
 }
-LAST_MODIFIED = "2026-08-27"
+LAST_MODIFIED = "2026-12-31"
 
 
 def absolute_url(language: str, page: str) -> str:
@@ -169,7 +169,7 @@ def render_home(language: str, catalog: dict[str, Any], template: Template) -> s
         "guide_url": absolute_url(language, "guide"),
         "play_store_url": PLAY_STORE_URL,
         "assets": "../assets/",
-        "styles": "../styles.css?rev=20260907-1",
+        "styles": "../styles.css?rev=20261231-1",
         "privacy_url": f"{BASE_URL}/privacy.html",
         "terms_url": f"{BASE_URL}/terms.html",
         "disclaimer_url": f"{BASE_URL}/disclaimer.html",
@@ -221,9 +221,10 @@ def render_guide(language: str, catalog: dict[str, Any], template: Template) -> 
         "hreflang": hreflang_links("guide"),
         "language_switcher": language_switcher(language, "guide"),
         "home_url": absolute_url(language, "home"),
+        "invite_link": escape(catalog["home"]["invite_link"]),
         "play_store_url": PLAY_STORE_URL,
         "assets": "../../assets/",
-        "styles": "../../styles.css?rev=20260907-1",
+        "styles": "../../styles.css?rev=20261231-1",
         "privacy_url": f"{BASE_URL}/privacy.html",
         "terms_url": f"{BASE_URL}/terms.html",
         "disclaimer_url": f"{BASE_URL}/disclaimer.html",
@@ -258,8 +259,9 @@ def build_sitemap() -> None:
                 "  </url>"
             )
     for legal in ("privacy.html", "terms.html", "disclaimer.html"):
+        modified = "2026-12-31" if legal == "privacy.html" else "2026-08-24"
         entries.append(
-            f"  <url><loc>{BASE_URL}/{legal}</loc><lastmod>2026-08-24</lastmod></url>"
+            f"  <url><loc>{BASE_URL}/{legal}</loc><lastmod>{modified}</lastmod></url>"
         )
     sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'

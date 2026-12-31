@@ -389,6 +389,52 @@ h1, h2, h3 {
   margin: 0;
 }
 
+.offer {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.offer + .offer {
+  padding-top: 16px;
+}
+
+.offer .feature,
+.offer details {
+  text-align: left;
+}
+
+.offer .activation,
+.offer details,
+.reward-intro {
+  max-width: 680px;
+  margin: 24px auto;
+}
+
+.offer summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.offer details {
+  padding: 14px 0;
+  border-block: 1px solid var(--border);
+}
+
+.offer details p {
+  margin: 12px 0 0;
+  color: var(--fg-dim);
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 16px;
+}
+
+.plans .feature:last-child {
+  border-color: var(--accent);
+}
+
 #privacy p {
   max-width: 640px;
   margin: 0 auto;
